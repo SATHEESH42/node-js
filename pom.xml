@@ -51,3 +51,4 @@
   </build>
 
 </project>
+<!-- This is a basic Maven POM file for a Java project. It specifies the project coordinates, Java version, and includes plugins for compiling Java code and packaging the application as a JAR file with a specified main class. --></project>
